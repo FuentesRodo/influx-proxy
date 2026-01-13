@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "influx-proxy",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "e949a019-0215-4c2c-bc21-44fc608257b0",
+			"database_name": "Coopervision_SW"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
